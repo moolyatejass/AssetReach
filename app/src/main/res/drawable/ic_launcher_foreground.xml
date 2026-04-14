@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- "AR" text as icon foreground -->
+    <group
+        android:pivotX="54"
+        android:pivotY="54">
+        <!-- Letter A -->
+        <path
+            android:fillColor="#FFFFFF"
+            android:pathData="M36.5,68L33.8,60.5L44.2,60.5L41.5,68L38.5,68L36.5,68ZM39,41L30,68L33,68L35,63.5L43,63.5L45,68L48,68L39,41Z"/>
+        <!-- Letter R -->
+        <path
+            android:fillColor="#FFFFFF"
+            android:pathData="M55,68L55,41L64,41C66.5,41 68.5,41.8 70,43.3C71.5,44.8 72.2,46.7 72.2,49C72.2,51.3 71.5,53.2 70,54.7C68.8,55.9 67.3,56.6 65.5,56.9L73,68L69.5,68L62.2,57L58,57L58,68L55,68ZM58,54L64,54C65.5,54 66.7,53.5 67.6,52.6C68.5,51.7 69,50.5 69,49C69,47.5 68.5,46.3 67.6,45.4C66.7,44.5 65.5,44 64,44L58,44L58,54Z"/>
+    </group>
+</vector>
