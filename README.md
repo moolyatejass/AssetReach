@@ -24,5 +24,3 @@ AssetReach is an Android application designed to help colleges, offices, and oth
 4. Sync the project with Gradle files.
 5. Build and run the app on an emulator or a physical device (Android 8.0 / API 26 or higher).
 
-## License
-This project was developed as a capstone project.
