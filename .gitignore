@@ -9,3 +9,13 @@ build/
 .cxx
 local.properties
 /app/google-services.json
+
+# Ignore documentation and unnecessary files
+*.docx
+*.pdf
+*.html
+*.txt
+*.py
+AssetReach_Documentation.md
+Code_Review.md
+antigravity_setup/
